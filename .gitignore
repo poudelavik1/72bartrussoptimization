@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+~$*
+diff_fe/results/raw_results.pkl
+local_backup_*/
